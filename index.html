@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NFT Shard | Fractionalize Everything</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body class="flex flex-col items-center justify-center min-h-screen p-8">
+
+    <div class="text-center mb-12">
+        <h1
+            class="text-6xl font-black mb-4 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-emerald-400">
+            NFT SHARD</h1>
+        <p class="text-gray-400 text-xl">Turn 1 NFT into 1,000 Liquid Tokens</p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 w-full max-w-4xl">
+        <!-- Lock Section -->
+        <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-blue-500 transition">
+            <h2 class="text-2xl font-bold mb-4">💎 Vault an NFT</h2>
+            <p class="text-gray-400 mb-6">Lock your SIP-009 NFT and mint 1000 $SHARD tokens.</p>
+            <input class="w-full bg-gray-900 border border-gray-600 rounded p-3 mb-4" placeholder="NFT ID (e.g. 142)" />
+            <button class="w-full bg-blue-500 hover:bg-blue-600 py-3 rounded font-bold">Fractionalize</button>
+        </div>
+
+        <!-- Redeem Section -->
+        <div class="bg-gray-800 p-8 rounded-2xl border border-gray-700 hover:border-emerald-500 transition">
+            <h2 class="text-2xl font-bold mb-4">🔥 Redeem Original</h2>
+            <p class="text-gray-400 mb-6">Burn 1000 $SHARD tokens to unlock the original vault.</p>
+            <input class="w-full bg-gray-900 border border-gray-600 rounded p-3 mb-4" placeholder="NFT ID to Unlock" />
+            <button class="w-full bg-emerald-500 hover:bg-emerald-600 py-3 rounded font-bold">Burn & Unlock</button>
+        </div>
+    </div>
+
+</body>
+
+</html>
